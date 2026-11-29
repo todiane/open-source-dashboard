@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:00:37.685Z",
+  "generated_at": "2026-11-29T07:25:26.988Z",
   "owners": [
     "todiane",
     "djangify"
@@ -34,7 +34,7 @@
       "open_prs": 0,
       "open_issues": 0,
       "unanswered_issues": 0,
-      "pushed_at": "2026-11-28T07:46:38Z",
+      "pushed_at": "2026-11-28T20:00:39Z",
       "ci": "pending",
       "latest_release": null,
       "unreleased_commits": null,
