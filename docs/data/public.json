@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:40:17.011Z",
+  "generated_at": "2026-12-11T15:04:05.758Z",
   "owners": [
     "todiane",
     "djangify"
@@ -34,7 +34,7 @@
       "open_prs": 0,
       "open_issues": 0,
       "unanswered_issues": 0,
-      "pushed_at": "2026-12-10T02:59:37Z",
+      "pushed_at": "2026-12-10T22:40:18Z",
       "ci": "pending",
       "latest_release": null,
       "unreleased_commits": null,
@@ -744,9 +744,9 @@
       "unreleased_commits": null,
       "community": 0,
       "health": {
-        "score": 44,
+        "score": 40,
         "parts": {
-          "activity": 4,
+          "activity": 0,
           "ci": 10,
           "license": 0,
           "community": 0,
