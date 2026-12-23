@@ -6410,6 +6410,14 @@
     }
   },
   "2026-12-23": {
+    "djangify/best-platform-to-sell-digital-products": {
+      "stars": 0,
+      "forks": 0
+    },
+    "djangify/djangify": {
+      "stars": 0,
+      "forks": 0
+    },
     "todiane/open-source-dashboard": {
       "stars": 0,
       "forks": 0
@@ -6436,10 +6444,6 @@
     },
     "todiane/todiane": {
       "stars": 1,
-      "forks": 0
-    },
-    "djangify/djangify": {
-      "stars": 0,
       "forks": 0
     },
     "todiane/invoice-generator": {

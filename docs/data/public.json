@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:46:48.993Z",
+  "generated_at": "2026-12-23T22:55:29.307Z",
   "owners": [
     "todiane",
     "djangify"
@@ -10,7 +10,7 @@
     "unanswered_issue_days": 7
   },
   "totals": {
-    "repos": 23,
+    "repos": 24,
     "stars": 7,
     "forks": 3,
     "open_prs": 0,
@@ -18,6 +18,81 @@
     "open_issues": 0
   },
   "repos": [
+    {
+      "full_name": "djangify/best-platform-to-sell-digital-products",
+      "owner": "djangify",
+      "name": "best-platform-to-sell-digital-products",
+      "url": "https://github.com/djangify/best-platform-to-sell-digital-products",
+      "description": "A sourced comparison of ten platforms for selling digital downloads: fees, payments, tax and data ownership",
+      "language": "HTML",
+      "license": "CC-BY-4.0",
+      "topics": [
+        "dataset",
+        "digital-products",
+        "ecommerce",
+        "platform-comparison",
+        "self-hosted"
+      ],
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "open_prs": 0,
+      "open_issues": 0,
+      "unanswered_issues": 0,
+      "pushed_at": "2026-12-23T14:28:16Z",
+      "ci": "passing",
+      "latest_release": null,
+      "unreleased_commits": null,
+      "community": 42,
+      "health": {
+        "score": 91,
+        "parts": {
+          "activity": 25,
+          "ci": 20,
+          "license": 10,
+          "community": 6,
+          "prs": 15,
+          "issues": 15
+        }
+      }
+    },
+    {
+      "full_name": "djangify/djangify",
+      "owner": "djangify",
+      "name": "djangify",
+      "url": "https://github.com/djangify/djangify",
+      "description": "Config files for my GitHub profile.",
+      "language": null,
+      "license": null,
+      "topics": [
+        "config",
+        "github-config"
+      ],
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "open_prs": 0,
+      "open_issues": 0,
+      "unanswered_issues": 0,
+      "pushed_at": "2026-12-23T14:07:23Z",
+      "ci": "none",
+      "latest_release": null,
+      "unreleased_commits": null,
+      "community": 28,
+      "health": {
+        "score": 69,
+        "parts": {
+          "activity": 25,
+          "ci": 10,
+          "license": 0,
+          "community": 4,
+          "prs": 15,
+          "issues": 15
+        }
+      }
+    },
     {
       "full_name": "todiane/open-source-dashboard",
       "owner": "todiane",
@@ -34,7 +109,7 @@
       "open_prs": 0,
       "open_issues": 0,
       "unanswered_issues": 0,
-      "pushed_at": "2026-12-23T05:59:22Z",
+      "pushed_at": "2026-12-23T13:46:50Z",
       "ci": "pending",
       "latest_release": null,
       "unreleased_commits": null,
@@ -258,42 +333,6 @@
         "parts": {
           "activity": 18,
           "ci": 20,
-          "license": 0,
-          "community": 4,
-          "prs": 15,
-          "issues": 15
-        }
-      }
-    },
-    {
-      "full_name": "djangify/djangify",
-      "owner": "djangify",
-      "name": "djangify",
-      "url": "https://github.com/djangify/djangify",
-      "description": "Config files for my GitHub profile.",
-      "language": null,
-      "license": null,
-      "topics": [
-        "config",
-        "github-config"
-      ],
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "open_prs": 0,
-      "open_issues": 0,
-      "unanswered_issues": 0,
-      "pushed_at": "2026-10-14T17:52:10Z",
-      "ci": "none",
-      "latest_release": null,
-      "unreleased_commits": null,
-      "community": 28,
-      "health": {
-        "score": 62,
-        "parts": {
-          "activity": 18,
-          "ci": 10,
           "license": 0,
           "community": 4,
           "prs": 15,
