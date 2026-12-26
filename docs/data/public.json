@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:00:00.578Z",
+  "generated_at": "2026-12-26T21:48:37.431Z",
   "owners": [
     "todiane",
     "djangify"
@@ -19,6 +19,44 @@
   },
   "repos": [
     {
+      "full_name": "djangify/adminita",
+      "owner": "djangify",
+      "name": "adminita",
+      "url": "https://github.com/djangify/adminita",
+      "description": "Django Tailwind Admin UI",
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [
+        "django",
+        "django-admin",
+        "django-admin-theme",
+        "django-admin-themes"
+      ],
+      "default_branch": "main",
+      "stars": 2,
+      "forks": 1,
+      "watchers": null,
+      "open_prs": 0,
+      "open_issues": 0,
+      "unanswered_issues": 0,
+      "pushed_at": "2026-12-26T21:05:42Z",
+      "ci": "passing",
+      "latest_release": null,
+      "unreleased_commits": null,
+      "community": 85,
+      "health": {
+        "score": 98,
+        "parts": {
+          "activity": 25,
+          "ci": 20,
+          "license": 10,
+          "community": 13,
+          "prs": 15,
+          "issues": 15
+        }
+      }
+    },
+    {
       "full_name": "todiane/open-source-dashboard",
       "owner": "todiane",
       "name": "open-source-dashboard",
@@ -34,7 +72,7 @@
       "open_prs": 0,
       "open_issues": 0,
       "unanswered_issues": 0,
-      "pushed_at": "2026-12-26T05:51:46Z",
+      "pushed_at": "2026-12-26T13:00:01Z",
       "ci": "pending",
       "latest_release": null,
       "unreleased_commits": null,
@@ -121,44 +159,6 @@
           "ci": 10,
           "license": 0,
           "community": 4,
-          "prs": 15,
-          "issues": 15
-        }
-      }
-    },
-    {
-      "full_name": "djangify/adminita",
-      "owner": "djangify",
-      "name": "adminita",
-      "url": "https://github.com/djangify/adminita",
-      "description": "Django Tailwind Admin UI",
-      "language": "HTML",
-      "license": "MIT",
-      "topics": [
-        "django",
-        "django-admin",
-        "django-admin-theme",
-        "django-admin-themes"
-      ],
-      "default_branch": "main",
-      "stars": 2,
-      "forks": 1,
-      "watchers": null,
-      "open_prs": 0,
-      "open_issues": 0,
-      "unanswered_issues": 0,
-      "pushed_at": "2026-12-14T10:41:12Z",
-      "ci": "passing",
-      "latest_release": null,
-      "unreleased_commits": null,
-      "community": 85,
-      "health": {
-        "score": 98,
-        "parts": {
-          "activity": 25,
-          "ci": 20,
-          "license": 10,
-          "community": 13,
           "prs": 15,
           "issues": 15
         }

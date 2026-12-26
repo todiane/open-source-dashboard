@@ -6704,6 +6704,10 @@
     }
   },
   "2026-12-26": {
+    "djangify/adminita": {
+      "stars": 2,
+      "forks": 1
+    },
     "todiane/open-source-dashboard": {
       "stars": 0,
       "forks": 0
@@ -6715,10 +6719,6 @@
     "djangify/djangify": {
       "stars": 0,
       "forks": 0
-    },
-    "djangify/adminita": {
-      "stars": 2,
-      "forks": 1
     },
     "todiane/deskledger": {
       "stars": 0,
