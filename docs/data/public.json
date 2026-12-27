@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:43:20.129Z",
+  "generated_at": "2026-12-27T13:14:35.208Z",
   "owners": [
     "todiane",
     "djangify"
@@ -19,6 +19,51 @@
   },
   "repos": [
     {
+      "full_name": "todiane/pipeline",
+      "owner": "todiane",
+      "name": "pipeline",
+      "url": "https://github.com/todiane/pipeline",
+      "description": "A small leads CRM that runs on your own computer. Track contacts, follow-ups, conversations and sales, with an optional Claude connector.",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "crm",
+        "django",
+        "local-first",
+        "mcp",
+        "python",
+        "sqlite",
+        "windows"
+      ],
+      "default_branch": "main",
+      "stars": 0,
+      "forks": 0,
+      "watchers": null,
+      "open_prs": 0,
+      "open_issues": 0,
+      "unanswered_issues": 0,
+      "pushed_at": "2026-12-27T12:09:28Z",
+      "ci": "none",
+      "latest_release": {
+        "tag": "v2026.12.27",
+        "published_at": "2026-12-27T12:09:29Z",
+        "url": "https://github.com/todiane/pipeline/releases/tag/v2026.12.27"
+      },
+      "unreleased_commits": 0,
+      "community": 42,
+      "health": {
+        "score": 81,
+        "parts": {
+          "activity": 25,
+          "ci": 10,
+          "license": 10,
+          "community": 6,
+          "prs": 15,
+          "issues": 15
+        }
+      }
+    },
+    {
       "full_name": "todiane/open-source-dashboard",
       "owner": "todiane",
       "name": "open-source-dashboard",
@@ -34,7 +79,7 @@
       "open_prs": 0,
       "open_issues": 0,
       "unanswered_issues": 0,
-      "pushed_at": "2026-12-26T21:48:38Z",
+      "pushed_at": "2026-12-27T05:43:21Z",
       "ci": "pending",
       "latest_release": null,
       "unreleased_commits": null,
@@ -200,39 +245,6 @@
           "ci": 10,
           "license": 10,
           "community": 9,
-          "prs": 15,
-          "issues": 15
-        }
-      }
-    },
-    {
-      "full_name": "todiane/pipeline",
-      "owner": "todiane",
-      "name": "pipeline",
-      "url": "https://github.com/todiane/pipeline",
-      "description": "CRM software",
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "default_branch": "main",
-      "stars": 0,
-      "forks": 0,
-      "watchers": null,
-      "open_prs": 0,
-      "open_issues": 0,
-      "unanswered_issues": 0,
-      "pushed_at": "2026-11-21T10:57:48Z",
-      "ci": "none",
-      "latest_release": null,
-      "unreleased_commits": null,
-      "community": 42,
-      "health": {
-        "score": 74,
-        "parts": {
-          "activity": 18,
-          "ci": 10,
-          "license": 10,
-          "community": 6,
           "prs": 15,
           "issues": 15
         }

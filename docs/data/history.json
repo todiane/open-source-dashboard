@@ -6802,6 +6802,10 @@
     }
   },
   "2026-12-27": {
+    "todiane/pipeline": {
+      "stars": 0,
+      "forks": 0
+    },
     "todiane/open-source-dashboard": {
       "stars": 0,
       "forks": 0
@@ -6819,10 +6823,6 @@
       "forks": 0
     },
     "todiane/deskledger": {
-      "stars": 0,
-      "forks": 0
-    },
-    "todiane/pipeline": {
       "stars": 0,
       "forks": 0
     },
